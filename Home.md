@@ -1,1 +1,3 @@
-Welcome to the awesomeaddmeto wiki!
+### Добро пожаловать в wiki чата каналов @addmeto и @techsparks
+Это место, куда мы складируем всякие вкусности и полезности.
+Если хочешь присоединиться, стучись к [@qqalexqq](https://t.me/qqalexqq)
