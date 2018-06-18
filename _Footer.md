@@ -1,0 +1,1 @@
+Powered by specialno obuchenimi gophers ![gopher ico](https://raw.githubusercontent.com/golang-lt/gophers.lt/master/static/favicon.ico)
